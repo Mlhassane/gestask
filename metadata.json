@@ -1,0 +1,6 @@
+{
+  "name": "Geo Reminders",
+  "description": "Une application de rappel de tâches basée sur le lieu (géorepérage) qui vous rappelle de faire vos tâches à proximité du lieu défini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
